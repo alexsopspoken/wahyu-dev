@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Wahyu Eka Saputra - Roblox Game Developer profesional dari Jambi, Indonesia">
+    <title>Wahyu Eka Saputra | Roblox Game Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="[fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap)" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">{</span>WES<span class="logo-bracket">}</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#tentang" class="nav-link">Tentang</a></li>
+                <li><a href="#skill" class="nav-link">Skill</a></li>
+                <li><a href="#project" class="nav-link">Project</a></li>
+                <li><a href="#pengalaman" class="nav-link">Pengalaman</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="status-dot"></span>
+                    Available for projects
+                </div>
+                <h1 class="hero-title">Wahyu Eka Saputra</h1>
+                <p class="hero-role">Roblox Game Developer</p>
+                <p class="hero-info">20 tahun • Kota Baru, Jambi</p>
+                <p class="hero-tagline">Membangun sistem Roblox yang scalable & menjaga performa server tetap stabil</p>
+                
+                <!-- Code Snippet Preview -->
+                <div class="code-preview">
+                    <div class="code-header">
+                        <span class="code-dot red"></span>
+                        <span class="code-dot yellow"></span>
+                        <span class="code-dot green"></span>
+                        <span class="code-filename">ServerScript.lua</span>
+                    </div>
+                    <pre class="code-content"><code><span class="keyword">local</span> <span class="variable">ServerManager</span> = <span class="function">require</span>(script.ServerManager)
+<span class="keyword">local</span> <span class="variable">DataStore</span> = game:GetService(<span class="string">"DataStoreService"</span>)
+
+<span class="comment">-- Initialize scalable system</span>
+ServerManager:<span class="function">Init</span>({
+    <span class="property">maxPlayers</span> = <span class="number">100</span>,
+    <span class="property">autoSave</span> = <span class="boolean">true</span>,
+    <span class="property">debugMode</span> = <span class="boolean">false</span>
+})</code></pre>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#project" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                        </svg>
+                        Lihat Project
+                    </a>
+                    <a href="#kontak" class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        Hubungi Saya
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="image-glow"></div>
+                    <div class="floating-element elem-1">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <div class="floating-element elem-2">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <div class="floating-element elem-3">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <img src="assets/profile.jpg" alt="Wahyu Eka Saputra - Roblox Developer" class="profile-image">
+                    <div class="image-border"></div>
+                </div>
+                <div class="stats-card">
+                    <div class="stat-item">
+                        <span class="stat-number">1,5+</span>
+                        <span class="stat-label">Tahun Experience</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">87+</span>
+                        <span class="stat-label">Project Selesai</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section class="section tentang" id="tentang">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">01</span>
+                <h2 class="section-title">Tentang Saya</h2>
+            </div>
+            
+            <div class="tentang-grid">
+                <div class="tentang-content">
+                    <p class="tentang-text">
+                        Saya <strong>Wahyu Eka Saputra</strong>, seorang Roblox developer yang fokus pada pembuatan sistem yang scalable dan menjaga stabilitas game yang sudah live. Saya berpengalaman dalam scripting, debugging sistem kompleks termasuk script obfuscator, serta optimasi performa untuk memastikan gameplay tetap lancar.
+                    </p>
+                    <p class="tentang-text">
+                        Setiap baris kode yang saya tulis dirancang untuk performa maksimal dan maintainability jangka panjang. Saya percaya bahwa game yang sukses dibangun di atas fondasi teknis yang solid.
+                    </p>
+                    
+                    <div class="tech-stack">
+                        <h3 class="tech-title">Tech Stack</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Lua</span>
+                            <span class="tech-tag">Roblox Studio</span>
+                            <span class="tech-tag">DataStore</span>
+                            <span class="tech-tag">RemoteEvents</span>
+                            <span class="tech-tag">ModuleScript</span>
+                            <span class="tech-tag">TweenService</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tentang-visual">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">developer_info.lua</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="line-number">1</span>
+                                <span class="keyword">local</span> <span class="variable">Developer</span> = {
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">2</span>
+                                <span class="property">    name</span> = <span class="string">"Wahyu Eka Saputra"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">3</span>
+                                <span class="property">    role</span> = <span class="string">"Roblox Developer"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">4</span>
+                                <span class="property">    location</span> = <span class="string">"Jambi, Indonesia"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">5</span>
+                                <span class="property">    focus</span> = {
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">6</span>
+                                <span class="string">        "Scalable Systems"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">7</span>
+                                <span class="string">        "Server Stability"</span>,
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">8</span>
+                                <span class="string">        "Performance Optimization"</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">9</span>
+                                    },
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">10</span>
+                                <span class="property">    available</span> = <span class="boolean">true</span>
+                            </div>
+                            <div class="terminal-line">
+                                <span class="line-number">11</span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skill Section -->
+    <section class="section skill" id="skill">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">02</span>
+                <h2 class="section-title">Skills</h2>
+            </div>
+            
+            <div class="skill-grid">
+                <div class="skill-card" data-skill="95">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Lua Scripting</h3>
+                    <p class="skill-desc">Penulisan kode Lua yang clean, efisien, dan mudah di-maintain</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 95%"></div>
+                    </div>
+                    <span class="skill-percent">95%</span>
+                </div>
+
+                <div class="skill-card" data-skill="90">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">ModuleScript Architecture</h3>
+                    <p class="skill-desc">Arsitektur modular untuk kode yang scalable dan reusable</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 90%"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+
+                <div class="skill-card" data-skill="92">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">RemoteEvent & RemoteFunction</h3>
+                    <p class="skill-desc">Komunikasi client-server yang aman dan teroptimasi</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 92%"></div>
+                    </div>
+                    <span class="skill-percent">92%</span>
+                </div>
+
+                <div class="skill-card" data-skill="88">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">DataStore System</h3>
+                    <p class="skill-desc">Penyimpanan data player yang reliable dengan auto-save</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 88%"></div>
+                    </div>
+                    <span class="skill-percent">88%</span>
+                </div>
+
+                <div class="skill-card" data-skill="85">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">UI (ScreenGui)</h3>
+                    <p class="skill-desc">Desain interface yang responsif dan user-friendly</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 85%"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+
+                <div class="skill-card" data-skill="90">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Sistem Game</h3>
+                    <p class="skill-desc">Economy, mechanics, dan gameplay systems</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 90%"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+
+                <div class="skill-card" data-skill="93">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                            <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                            <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                            <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Maintenance Server</h3>
+                    <p class="skill-desc">Menjaga stabilitas server dan handling live issues</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 93%"></div>
+                    </div>
+                    <span class="skill-percent">93%</span>
+                </div>
+
+                <div class="skill-card" data-skill="87">
+                    <div class="skill-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Debugging & Obfuscator</h3>
+                    <p class="skill-desc">Analisis dan debugging script kompleks termasuk obfuscated code</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 87%"></div>
+                    </div>
+                    <span class="skill-percent">87%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+    <section class="section project" id="project">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">03</span>
+                <h2 class="section-title">Projects</h2>
+            </div>
+            
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <span class="project-tag">System</span>
+                    </div>
+                    <h3 class="project-title">Sistem Ekonomi Roblox</h3>
+                    <p class="project-desc">
+                        Sistem ekonomi in-game yang lengkap dengan currency management, shop system, dan transaction logging.
+                    </p>
+                    <div class="project-features">
+                        <h4>Fitur Utama:</h4>
+                        <ul>
+                            <li>Multi-currency support (Coins, Gems, Premium)</li>
+                            <li>Shop system dengan dynamic pricing</li>
+                            <li>Transaction history & rollback</li>
+                            <li>Anti-exploit validation</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>Lua</span>
+                        <span>DataStore</span>
+                        <span>RemoteFunction</span>
+                        <span>ModuleScript</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <span class="project-tag">Stability</span>
+                    </div>
+                    <h3 class="project-title">Sistem Stabilitas Server</h3>
+                    <p class="project-desc">
+                        Framework untuk menjaga server tetap stabil dengan auto-recovery, memory management, dan error handling.
+                    </p>
+                    <div class="project-features">
+                        <h4>Fitur Utama:</h4>
+                        <ul>
+                            <li>Auto-recovery dari crash</li>
+                            <li>Memory leak detection</li>
+                            <li>Real-time performance monitoring</li>
+                            <li>Graceful error handling</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>Lua</span>
+                        <span>RunService</span>
+                        <span>DebugProfiler</span>
+                        <span>BindableEvent</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                        </div>
+                        <span class="project-tag">Security</span>
+                    </div>
+                    <h3 class="project-title">Sistem Script Aman</h3>
+                    <p class="project-desc">
+                        Solusi untuk menangani dan menganalisis obfuscated scripts tanpa mengganggu fungsionalitas game.
+                    </p>
+                    <div class="project-features">
+                        <h4>Fitur Utama:</h4>
+                        <ul>
+                            <li>Safe obfuscator integration</li>
+                            <li>Code integrity verification</li>
+                            <li>Deobfuscation analysis tools</li>
+                            <li>Secure module loading</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>Lua</span>
+                        <span>LoadString</span>
+                        <span>HttpService</span>
+                        <span>ModuleScript</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 4 23 10 17 10"></polyline>
+                                <polyline points="1 20 1 14 7 14"></polyline>
+                                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                            </svg>
+                        </div>
+                        <span class="project-tag">DevOps</span>
+                    </div>
+                    <h3 class="project-title">Sistem Update Game Live</h3>
+                    <p class="project-desc">
+                        Pipeline untuk melakukan update game tanpa downtime dengan versioning dan rollback capability.
+                    </p>
+                    <div class="project-features">
+                        <h4>Fitur Utama:</h4>
+                        <ul>
+                            <li>Zero-downtime deployment</li>
+                            <li>Version control system</li>
+                            <li>Instant rollback capability</li>
+                            <li>A/B testing support</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>Lua</span>
+                        <span>MessagingService</span>
+                        <span>DataStore</span>
+                        <span>TeleportService</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman Section -->
+    <section class="section pengalaman" id="pengalaman">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">04</span>
+                <h2 class="section-title">Pengalaman & Keahlian</h2>
+            </div>
+            
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="exp-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                            <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                            <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                            <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3>Server Stability</h3>
+                    <p>Menjaga server game Roblox tetap stabil dengan monitoring real-time dan quick response terhadap issues.</p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="exp-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                        </svg>
+                    </div>
+                    <h3>Bug Fixing</h3>
+                    <p>Memperbaiki bug dengan surgical precision tanpa merusak sistem lain atau menimbulkan regression.</p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="exp-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                        </svg>
+                    </div>
+                    <h3>Performance Optimization</h3>
+                    <p>Optimasi performa game untuk gameplay yang smooth bahkan dengan banyak player concurrent.</p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="exp-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                        </svg>
+                    </div>
+                    <h3>Zero-Downtime Updates</h3>
+                    <p>Update sistem tanpa downtime menggunakan hot-reload dan graceful migration strategies.</p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="exp-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Scalable Architecture</h3>
+                    <p>Membangun sistem dari nol yang scalable, siap untuk growth tanpa perlu rewrite.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section class="section kontak" id="kontak">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">05</span>
+                <h2 class="section-title">Hubungi Saya</h2>
+            </div>
+            
+            <div class="kontak-grid">
+                <div class="kontak-info">
+                    <h3>Mari Berkolaborasi</h3>
+                    <p>Punya project Roblox yang butuh developer berpengalaman? Atau ingin diskusi tentang sistem game? Jangan ragu untuk menghubungi saya.</p>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Discord">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                            </svg>
+                            <span>Discord</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                            <span>Twitter/X</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Roblox">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5.164 0L.16 18.928 18.836 24l5.004-18.928L5.164 0zm7.906 15.906l-4.086-1.116 1.128-4.128 4.086 1.116-1.128 4.128z"/>
+                            </svg>
+                            <span>Roblox</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" required placeholder="Nama lengkap kamu">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Ceritakan tentang project kamu..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                        Kirim Pesan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="footer-logo">
+                    <span class="logo-bracket">{</span>WES<span class="logo-bracket">}</span>
+                </a>
+                <p class="footer-text">Wahyu Eka Saputra © 2026</p>
+                <p class="footer-tagline">Building scalable Roblox experiences</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
